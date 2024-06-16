@@ -1,6 +1,6 @@
 This method lets you render an [Eta](https://eta.js.org) template in HTML format as a **PDF document**
 and send it as HTTP response.
-Its signature and use is basically the same as [the `ctx.render()` method](html.md).
+Its signature and use is basically the same as [the `ctx.render()` method](The-ctx.render()-method).
 
 ```js
 import {join} from "node:path";
@@ -59,7 +59,7 @@ of [all configuration settings](https://playwright.dev/docs/api/class-browsertyp
 supported by the `browser` option.
 
 ## Rendering options
-The `ctx.renderPdf()` method supports the same options as [the `ctx.render()` method](html.md) (i.e. `async` and `writeResponse`).
+The `ctx.renderPdf()` method supports the same options as [the `ctx.render()` method](The-ctx.render()-method) (i.e. `async` and `writeResponse`).
 
 Other options are available to specifically customize the PDF rendering.
 These options are specified in the `ctx.renderPdf()` call and passed directly to the
