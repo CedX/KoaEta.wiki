@@ -72,6 +72,6 @@ app.use(async ctx => {
     html: await ctx.render("view", {}, {writeResponse: false})
   });
 	
-  ctx.status = 204; // No content.
+  ctx.body = null; // 204 No Content.
 });
 ```
