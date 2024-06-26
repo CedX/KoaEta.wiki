@@ -1,6 +1,8 @@
 This method lets you render an [Eta](https://eta.js.org) template in HTML format as a **PDF document**
 and send it as HTTP response.
 Its signature and use is basically the same as [the `ctx.render()` method](The-ctx.render()-method).
+Its signature and usage are basically the same as those of [the `ctx.render()` method](The-ctx.render()-method),
+except that it returns a [Buffer](https://nodejs.org/api/buffer.html) instead of a string.
 
 ```js
 import {join} from "node:path";
