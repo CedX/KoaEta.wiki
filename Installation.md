@@ -22,5 +22,5 @@ npm install @cedx/koa-eta
 Now in your [JavaScript](https://developer.mozilla.org/docs/Web/JavaScript) code, you can use:
 
 ```js
-import eta from "@cedx/koa-eta";
+import {eta} from "@cedx/koa-eta";
 ```
