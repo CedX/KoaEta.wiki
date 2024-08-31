@@ -1,9 +1,9 @@
 This method lets you render an [Eta](https://eta.js.org) template as a **string** and send it as HTTP response.
 
 ```js
-import {join} from "node:path";
-import eta from "@cedx/koa-eta";
+import {eta} from "@cedx/koa-eta";
 import Koa from "koa";
+import {join} from "node:path";
 
 const app = new Koa;
 eta(app, {views: join(import.meta.dirname, "path/to/view/folder")});
