@@ -14,7 +14,7 @@ This library provides an `eta()` function that you simply invoke by passing the 
 of your Koa application as an argument.
 
 ```js
-import eta from "@cedx/koa-eta";
+import {eta} from "@cedx/koa-eta";
 import Koa from "koa";
 
 // Initialize the application.
@@ -44,8 +44,8 @@ These options are directly passed to the `Eta` constructor.
 The most important one is the `views` option that let you specify the path of the directory containing your view templates.
 
 ```js
+import {eta} from "@cedx/koa-eta";
 import {join} from "node:path";
-import eta from "@cedx/koa-eta";
 
 // Initialize the template engine.
 const directory = join(import.meta.dirname, "path/to/view/folder");
