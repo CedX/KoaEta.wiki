@@ -4,9 +4,9 @@ Its signature and usage are basically the same as those of [the `ctx.render()` m
 except that it returns a [Buffer](https://nodejs.org/api/buffer.html) instead of a string.
 
 ```js
-import {join} from "node:path";
-import eta from "@cedx/koa-eta";
+import {eta} from "@cedx/koa-eta";
 import Koa from "koa";
+import {join} from "node:path";
 
 const app = new Koa;
 eta(app, {views: join(import.meta.dirname, "path/to/view/folder")});
