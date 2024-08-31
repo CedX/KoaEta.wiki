@@ -53,8 +53,8 @@ eta(app, {views: directory});
 ```
 
 > [!WARNING]
-> The `views` option **must** be set to use the template engine.  
-> Otherwise, an `EtaFileResolution` error will be raised.
+> The `views` option **should** be set to use the template engine.  
+> Otherwise, an `EtaFileResolution` error will be raised when rendering file-based templates.
 
 Please refer to the [Eta documentation](https://eta.js.org) for details
 of [all configuration options](https://eta.js.org/docs/api/configuration).
