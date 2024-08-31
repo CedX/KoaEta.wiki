@@ -22,12 +22,12 @@ Its signature is as follows:
 
 ```js
 /**
- * @param {string} view - The view name.
- * @param {object} data - The data that should be made available in the view.
- * @param {Partial<RenderingOptions>} renderingOptions - The rendering options.
- * @returns {Promise<string>} The rendering result.
+ * @param view - The view name.
+ * @param data - The data that should be made available in the view.
+ * @param renderingOptions - The rendering options.
+ * @returns The rendering result.
  */
-async render(view, data = {}, renderingOptions = {})
+render(view: string, data: object = {}, renderingOptions: Partial<RenderingOptions> = {}): Promise<string>;
 ```
 
 ## Rendering options
