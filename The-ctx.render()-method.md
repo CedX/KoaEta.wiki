@@ -24,10 +24,10 @@ Its signature is as follows:
 /**
  * @param view - The view name.
  * @param data - The data that should be made available in the view.
- * @param renderingOptions - The rendering options.
+ * @param options - The rendering options.
  * @returns The rendering result.
  */
-render(view: string, data: object = {}, renderingOptions: Partial<RenderingOptions> = {}): Promise<string>;
+render(view: string, data: object = {}, options: Partial<RenderingOptions> = {}): Promise<string>;
 ```
 
 ## Rendering options
