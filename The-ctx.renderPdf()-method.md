@@ -32,7 +32,7 @@ Your server must therefore be sufficiently sized to accept such a load.
 > of some kind to avoid having to render the same PDF every time your server receives a request.
 
 The `eta()` function accepts a `browser` option which is an object that is directly passed
-to the [`BrowserType.launch()`](https://playwright.dev/docs/api/class-browsertype#browser-type-launch) method
+to the [`PuppeteerNode.launch()`](https://pptr.dev/api/puppeteer.puppeteernode.launch) method
 provided by [Puppeteer](https://pptr.dev).
 Use it to customize which browser will be used to render PDF documents.
 
