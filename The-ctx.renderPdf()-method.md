@@ -33,7 +33,7 @@ Your server must therefore be sufficiently sized to accept such a load.
 
 The `eta()` function accepts a `browser` option which is an object that is directly passed
 to the [`BrowserType.launch()`](https://playwright.dev/docs/api/class-browsertype#browser-type-launch) method
-provided by [Playwright](https://playwright.dev).
+provided by [Puppeteer](https://pptr.dev).
 Use it to customize which browser will be used to render PDF documents.
 
 ```js
@@ -44,7 +44,7 @@ eta(app, {
 });
 ```
 
-Please refer to the [Playwright documentation](https://playwright.dev) for details
+Please refer to the [Puppeteer documentation](https://pptr.dev) for details
 of [all configuration settings](https://playwright.dev/docs/api/class-browsertype#browser-type-launch)
 supported by the `browser` option.
 
@@ -53,7 +53,7 @@ The `ctx.renderPdf()` method supports the same options as [the `ctx.render()` me
 
 Other options are available to specifically customize the PDF rendering.
 These options are specified in the `ctx.renderPdf()` call and passed directly to the
-[`Page.pdf()`](https://playwright.dev/docs/api/class-page#page-pdf) method provided by [Playwright](https://playwright.dev).
+[`Page.pdf()`](https://playwright.dev/docs/api/class-page#page-pdf) method provided by [Puppeteer](https://pptr.dev).
 
 ```js
 app.use(async ctx => {
@@ -65,6 +65,6 @@ app.use(async ctx => {
 });
 ```
 
-Please refer to the [Playwright documentation](https://playwright.dev) for details
+Please refer to the [Puppeteer documentation](https://pptr.dev) for details
 of [all configuration options](https://playwright.dev/docs/api/class-page#page-pdf)
 supported by the PDF rendering.
