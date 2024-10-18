@@ -21,21 +21,10 @@ app.use(async ctx => {
 > The content type of the HTTP response will automatically be set to `application/pdf`.
 
 ## Setup
-To render view templates as PDF documents, this library relies on the [Playwright](https://playwright.dev) project
-and the [Chromium](https://www.chromium.org/Home) web browser (or a derivative
-such as [Google Chrome](https://www.google.com/chrome) or [Microsoft Edge](https://www.microsoft.com/edge)).
+To render view templates as PDF documents, this library relies on the [Puppeteer](https://pptr.dev) project
+and the [Chromium](https://www.chromium.org/Home) web browser.
 
-What does this mean? First of all, you need to make sure that Chromium is correctly installed.
-To do this, run the following command in a terminal:
-
-```shell
-npx playwright install --with-deps chromium
-```
-
-> [!TIP]
-> You can skip this step if you prefer to use Chrome or Edge, and already have it installed on your system.
-
-Secondly, you need to be aware that this rendering method is heavy in terms of memory consumption and CPU usage.
+What does this mean? You need to be aware that this rendering method is heavy in terms of memory consumption and CPU usage.
 Your server must therefore be sufficiently sized to accept such a load.
 
 > [!CAUTION]
