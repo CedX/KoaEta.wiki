@@ -27,9 +27,7 @@ that you can use to render [Eta](https://eta.js.org) view templates.
 
 ```js
 // Render the "view.eta" template.
-app.use(async ctx => {
-  return ctx.render("view");
-});
+app.use(ctx => ctx.render("view"));
 ```
 
 For more information, visit the pages dedicated to each of them:
