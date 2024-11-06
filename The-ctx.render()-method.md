@@ -27,7 +27,7 @@ Its signature is as follows:
  * @param options - The rendering options.
  * @returns The rendering result.
  */
-render(view: string, data: object = {}, options: Partial<RenderingOptions> = {}): Promise<string>;
+render(view: string, data: object = {}, options: RenderingOptions = {}): Promise<string>;
 ```
 
 ## Rendering options
