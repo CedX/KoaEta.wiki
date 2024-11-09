@@ -9,8 +9,8 @@ const app = new Koa;
 eta(app, {views: join(import.meta.dirname, "path/to/view/folder")});
 
 app.use(ctx => {
-  const viewData = {message: "Hello World!"};
-  return ctx.render("view", viewData);
+  const locals = {message: "Hello World!"};
+  return ctx.render("view", locals);
 });
 ```
 
@@ -40,8 +40,8 @@ by setting the `async` option to `true`.
 ```js
 // The "view.eta" template contains asynchronous statements.
 app.use(ctx => {
-  const viewData = {message: "Hello World!"};
-  return ctx.render("view", viewData, {async: true});
+  const locals = {message: "Hello World!"};
+  return ctx.render("view", locals, {async: true});
 });
 ```
 
@@ -57,8 +57,8 @@ You can do this by setting the `writeResponse` option to `false`.
 ```js
 // Use a different content type, such as `application/xml` for an XML view.
 app.use(async ctx => {
-  const viewData = {items: ["one", "two", "three"]};
-  ctx.body = await ctx.render("view", viewData, {writeResponse: false});
+  const locals = {items: ["one", "two", "three"]};
+  ctx.body = await ctx.render("view", locals, {writeResponse: false});
   ctx.type = "xml";
 });
 
