@@ -23,11 +23,11 @@ Its signature is as follows:
 ```js
 /**
  * @param view - The view name.
- * @param data - The data that should be made available in the view.
+ * @param locals - The data that should be made available in the view.
  * @param options - The rendering options.
  * @returns The rendering result.
  */
-render(view: string, data: object = {}, options: RenderingOptions = {}): Promise<string>;
+render(view: string, locals: object = {}, options: RenderingOptions = {}): Promise<string>;
 ```
 
 ## Rendering options
