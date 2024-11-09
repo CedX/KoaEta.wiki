@@ -12,8 +12,8 @@ const app = new Koa;
 eta(app, {views: join(import.meta.dirname, "path/to/view/folder")});
 
 app.use(ctx => {
-  const viewData = {message: "Hello World!"};
-  return ctx.renderPdf("view", viewData);
+  const locals = {message: "Hello World!"};
+  return ctx.renderPdf("view", locals);
 });
 ```
 
@@ -57,8 +57,8 @@ These options are specified in the `ctx.renderPdf()` call and passed directly to
 
 ```js
 app.use(ctx => {
-  const viewData = {message: "Hello World!"};
-  return ctx.renderPdf("view", viewData, {
+  const locals = {message: "Hello World!"};
+  return ctx.renderPdf("view", locals, {
     format: "A4",
     outline: true
   });
