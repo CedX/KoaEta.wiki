@@ -8,9 +8,9 @@ import {join} from "node:path";
 const app = new Koa;
 eta(app, {views: join(import.meta.dirname, "path/to/view/folder")});
 
-app.use(ctx => {
+app.use(async ctx => {
   const locals = {message: "Hello World!"};
-  return ctx.render("view", locals);
+  await ctx.render("view", locals);
 });
 ```
 
@@ -39,9 +39,9 @@ by setting the `async` option to `true`.
 
 ```js
 // The "view.eta" template contains asynchronous statements.
-app.use(ctx => {
+app.use(async ctx => {
   const locals = {message: "Hello World!"};
-  return ctx.render("view", locals, {async: true});
+  await ctx.render("view", locals, {async: true});
 });
 ```
 
