@@ -52,3 +52,6 @@ eta(app, {views: directory});
 
 Please refer to the [Eta documentation](https://eta.js.org) for details
 of [all configuration options](https://eta.js.org/docs/api/configuration).
+
+## See also
+- [API reference](https://cedx.github.io/koa-eta)
